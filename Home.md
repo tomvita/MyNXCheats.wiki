@@ -12,4 +12,9 @@ Here you will find some tutorial on making cheats using Breeze
 ### Search for any change
 ## Search for variant of what is on screen
 
-## 
+# Hacking memory
+
+# Making cheat code
+## Pointer
+## ASM
+
