@@ -26,7 +26,7 @@ Play the game so that the value of interest changes. Bear in mind ([What are mem
 ## Look at the size of the list
 Ideally you want it to be 1.
 You may want to start hacking if you can't narrow it down further than a few screen full.
-You may just want to hack them all just to see if you are on the right track. Bearing in mind that this may crash the game. Generally hacking integer is riskier than floating points.
+You may just want to hack them all just to see if you are on the right track. Bearing in mind that this may crash the game. Generally hacking integer is riskier than floating points. Breeze support freezing up to 100 and hacking up to 1000 at one go. 
 
 ## Hack them and see what happens
 
