@@ -11,9 +11,15 @@ When a game screen show you numbers that makes searching easier.
 ### Direct Search
 The most commonly used data types are u32, f32, f64. Start you search with "==*"  
 ### Range Search
+[A..B] search for value where A <= Value <= B. 
+Some times you need to do this even with a integer value shown on screen. Say you see 5 on screen but it may be a float with decimal point omitted. Search for [4.5 .. 5.5] to find it.
 ### Try with different data types
-You have to guess what datatype the game use, then start your search
+While not commonly use be sure to also check u16 then u8.
 ## Search for variant of what is on screen
+### Sometimes the game count what you used and display what you have. 
+For example total life = 5, used = 3, life = 5-3. You see 2 but you want to search for 3.
+### Exp to next level
+Actual Exp is what you want to find. Exp to next level is calculated from the Exp required to next level - Actual Exp. 
 ## Unknown search
 ### Start with a range
 ### Start with a full dump
