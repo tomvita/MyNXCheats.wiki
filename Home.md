@@ -17,11 +17,8 @@ Some times you need to do this even with a integer value shown on screen. Say yo
 While not commonly use be sure to also check u16 then u8.
 ### Group Search
 Search for group of numbers for example HP, max HP; HP, SP, MP;
-
 use [A,B](A next to B) or 
-
 [A,,B] (A in the vicinity of B up to a distance of "A ,, B distance =") or 
-
 [A.B.C] (A in the vicinity of B and C up to a distance of "A ,, B distance =")
 ## Search for variant of what is on screen
 ### Sometimes the game count what you used and display what you have. 
