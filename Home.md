@@ -15,6 +15,9 @@ The most commonly used data types are u32, f32, f64. Start you search with "==*"
 Some times you need to do this even with a integer value shown on screen. Say you see 5 on screen but it may be a float with decimal point omitted. Search for [4.5 .. 5.5] to find it.
 ### Try with different data types
 While not commonly use be sure to also check u16 then u8.
+### Group Search
+Search for group of numbers for example HP, max HP; HP, SP, MP;
+use [A,B](A next to B) or [A,,B] A in the vicinity of B up to a distance of "A ,, B distance =" or [A.B.C] A in the vicinity of B and C up to a distance of "A ,, B distance ="
 ## Search for variant of what is on screen
 ### Sometimes the game count what you used and display what you have. 
 For example total life = 5, used = 3, life = 5-3. You see 2 but you want to search for 3.
