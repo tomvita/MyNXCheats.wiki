@@ -21,7 +21,7 @@ You have to guess what datatype the game use, then start your search
 ### Search for any change
 # Narrow down the list of candidates
 If the list is large you may have to narrow it down first before hacking or you may grow old before you actually get something useful.
-Play the game so that the value of interest changes. Bear in mind that the address [have to stay static](https://github.com/tomvita/MyNXCheats/wiki#what-are-memory-addresses-of-consequence). Repeat the search to narrow down the list. 
+Play the game so that the value of interest changes. Bear in mind the address have to stay static while you search [What are memory addresses of consequence](https://github.com/tomvita/MyNXCheats/wiki#what-are-memory-addresses-of-consequence). Repeat the search to narrow down the list. 
 # What to do with the list of candidates found
 ## Look at the size of the list
 
