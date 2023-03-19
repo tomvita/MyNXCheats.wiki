@@ -24,7 +24,7 @@ If the list is large you may have to narrow it down first before hacking or you 
 Play the game so that the value of interest changes. Bear in mind ([What are memory addresses of consequence](https://github.com/tomvita/MyNXCheats/wiki#what-are-memory-addresses-of-consequence)) the address have to stay static while you search. Repeat the search ([Search for memory addresses of consequence](https://github.com/tomvita/MyNXCheats/wiki#search-for-memory-addresses-of-consequence)) to narrow down the list. 
 # What to do with the list of candidates found
 ## Look at the size of the list
-Ideally you want it to be 1
+Ideally you want it to be 1.
 You may want to start hacking if you can't narrow it down further than a few screen full.
 You may just want to hack them all just to see if you are on the right track. Bearing in mind that this may crash the game. Generally hacking integer is riskier than floating points.
 
