@@ -27,8 +27,6 @@ Play the game so that the value of interest changes. Bear in mind ([What are mem
 
 ## Hack them and see what happens
 
-# Hacking memory
-
 # Making cheat code
 ## Pointer
 ## ASM
